@@ -1,0 +1,28 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Fruitz-Custom';
+  src: url('/fonts/Fruitz.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+* {
+  font-family: 'Alexandria', sans-serif !important;
+}
+.fruitz-font {
+  font-family: 'Fruitz-Custom', sans-serif !important;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html, #root {
+  width: 100%;
+  height: 100%;
+  background-color: #ECE8E6!important;
+}
